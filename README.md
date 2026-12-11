@@ -83,3 +83,4 @@ endmodule
 <img width="1918" height="800" alt="image" src="https://github.com/user-attachments/assets/11a92617-295f-4bae-ab67-0627b3b85c7c" />
 
 **RESULTS**
+Thus JK flipflop is implemented using verilog and their functionality is validated using their functional tables
