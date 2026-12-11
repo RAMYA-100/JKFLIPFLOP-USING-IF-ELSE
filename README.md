@@ -38,11 +38,48 @@ The maximum possible groupings of adjacent ones are already shown in the figure.
 
 **PROGRAM**
 
-/* Program for flipflops and verify its truth table in quartus using Verilog programming. Developed by: RegisterNumber:
+/* Program for flipflops and verify its truth table in quartus using Verilog programming. Developed by:Ramya L RegisterNumber:212225040330
+```
+module JK(q, qb,j,k,clock,reset);
+    input j,k,clock,reset;
+    output reg q, qb;
+	 
+always @ (posedge (clock))
+
+    begin 
+        if (!reset)
+            begin
+               q <= q;
+               qb <=qb;
+            end   
+        
+else
+	begin
+		if(j==0&&k==0)
+			begin
+			q<=q;
+			qb<=qb;
+			end
+		else if(j!=k)
+			begin
+			q<=j;
+			qb<=k;
+			end
+		else if(j==1&&k==1)
+			begin
+			q<=~q;
+			qb<=~qb;
+			end
+	end
+end      
+endmodule
+```
 */
 
 **RTL LOGIC FOR FLIPFLOPS**
+<img width="1221" height="683" alt="Screenshot 2026-12-11 095117" src="https://github.com/user-attachments/assets/53b3e1ca-00ff-4ba7-a760-4664a895d9da" />
 
 **TIMING DIGRAMS FOR FLIP FLOPS**
+<img width="1918" height="800" alt="image" src="https://github.com/user-attachments/assets/11a92617-295f-4bae-ab67-0627b3b85c7c" />
 
 **RESULTS**
